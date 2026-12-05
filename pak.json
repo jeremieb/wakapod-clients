@@ -1,0 +1,15 @@
+{
+  "name": "Wakapod",
+  "version": "v0.1.1",
+  "type": "TOOL",
+  "description": "Listen to your Wakapod podcasts: sign in at wakapod.app/link and play the episode you were listening to.",
+  "author": "Wakapod",
+  "repo_url": "https://github.com/jeremieb/wakapod-clients",
+  "release_filename": "Wakapod.pak.zip",
+  "platforms": [
+    "tg5040"
+  ],
+  "changelog": {
+    "v0.1.1": "First public release: sign in with a code at wakapod.app/link, play the episode you were listening to, skip, save."
+  }
+}
