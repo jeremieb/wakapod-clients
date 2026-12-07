@@ -7,7 +7,7 @@
 
 <p align="center">
   <strong>Wakapod on small devices.</strong><br>
-  Start an episode on your phone or computer, pick up your handheld, and keep listening.
+  Start an episode on your phone or computer, pick up your handheld or e-reader, and keep listening.
 </p>
 
 <p align="center">
@@ -20,13 +20,15 @@
 
 ---
 
-This repository publishes the Wakapod clients for alternative devices. Each one plays the episode you are
-listening to in Wakapod, and syncs your position, listening time, and saved episodes with your other Wakapod apps.
+This repository publishes the Wakapod clients for alternative devices. Each one follows the episode you are
+listening to in Wakapod, plays it on supported hardware, and syncs your position, listening time, and saved episodes
+with your other Wakapod apps.
 
 | Client | Device | Download | Guide |
 |---|---|---|---|
 | **Wakapod for Playdate** | Playdate | `Wakapod-Playdate-X.Y.Z.pdx.zip` | [Playdate client](https://doc.wakapod.app/playdate/) |
 | **Wakapod for NextUI** | TrimUI Brick, TrimUI Smart Pro (NextUI) | `Wakapod-NextUI-tg5040-X.Y.Z.zip` | [NextUI client](https://doc.wakapod.app/nextui/) |
+| **Wakapod for KOReader** | E-readers running KOReader (playback on some Kobo models only) | `Wakapod-KOReader-X.Y.Z.zip` | [KOReader client](https://doc.wakapod.app/koreader/) |
 
 All clients share one version number: every [release](https://github.com/jeremieb/wakapod-clients/releases) holds
 the files of each client built for that version, with its own section of the release notes.
@@ -41,11 +43,11 @@ the files of each client built for that version, with its own section of the rel
 
 Every client signs in the same way, without typing a password on the device:
 
-1. Open Wakapod on the device. It shows a short code.
+1. Open Wakapod on the device. It shows a short code (on KOReader, choose **Sign in** first).
 2. On your phone or computer, open [wakapod.app/link](https://wakapod.app/link), sign in, and enter the code.
-3. After a few seconds the device shows the episode you are listening to.
+3. After a few seconds the device shows the episode you are listening to (on KOReader, choose **Now playing**).
 
-If nothing is playing yet, start an episode in Wakapod on another device: it shows up on the handheld.
+If nothing is playing yet, start an episode in Wakapod on another device: it shows up on the device.
 
 ## Wakapod for Playdate
 
@@ -80,6 +82,31 @@ unzip it at the root of the SD card (it adds `Tools/tg5040/Wakapod.pak`), then o
 repository describes it for the store.
 
 [Full NextUI guide →](https://doc.wakapod.app/nextui/)
+
+## Wakapod for KOReader
+
+A plugin for [KOReader](https://koreader.rocks). See what you are listening to, browse your queue and favorites,
+save episodes, and mark them played. On a compatible Kobo, you can also play episodes on the e-reader itself.
+
+> **Playback is experimental.** It needs Bluetooth headphones or a speaker and a MediaTek Kobo, and has only been
+> tested on a Kobo Libra Colour. Clara BW, Clara Colour, and Sage may work. Libra 2 and Io are not supported.
+> Connect the headphones first, with the Bluetooth menu of
+> [kobo.koplugin](https://ogkevin.github.io/kobo.koplugin/features/bluetooth.html) (a separate plugin).
+
+Download `Wakapod-KOReader-X.Y.Z.zip` from the [latest release](https://github.com/jeremieb/wakapod-clients/releases/latest),
+unzip it, copy the `wakapod.koplugin` folder into KOReader's `plugins` folder (on Kobo: `.adds/koreader/plugins/`),
+then restart KOReader. Open Wakapod from its icon in the top menu bar, or from **Tools > More tools > Wakapod**.
+
+| Menu or button | Action |
+|---|---|
+| **Now playing** | Show the current episode |
+| **Play** / **Pause** | Play the episode on the e-reader, or pause it |
+| **Back 15 s** / **Forward 30 s** | Skip within the episode |
+| **Queue** and **Favorites** | Tap an episode to play it, save or remove it, or mark it played |
+| **Playback check** / **Playback log** | See what your e-reader supports, and what happened during the last playback |
+| **Sign out** | Sign out of Wakapod on this e-reader |
+
+[Full KOReader guide →](https://doc.wakapod.app/koreader/)
 
 ## Updating
 
