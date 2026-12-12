@@ -6,8 +6,8 @@
 </p>
 
 <p align="center">
-  <strong>Wakapod on small devices.</strong><br>
-  Start an episode on your phone or computer, pick up your handheld or e-reader, and keep listening.
+  <strong>Wakapod for Mac, and on small devices.</strong><br>
+  Start an episode on your phone or computer, pick up your Mac, handheld or e-reader, and keep listening.
 </p>
 
 <p align="center">
@@ -20,18 +20,31 @@
 
 ---
 
-This repository publishes the Wakapod clients for alternative devices. Each one follows the episode you are
-listening to in Wakapod, plays it on supported hardware, and syncs your position, listening time, and saved episodes
-with your other Wakapod apps.
+This repository publishes Wakapod for Mac and the Wakapod clients for alternative devices. They sync your position,
+listening time, and saved episodes with your other Wakapod apps.
 
 | Client | Device | Download | Guide |
 |---|---|---|---|
+| **Wakapod for Mac** | Mac (macOS 26.6 or later) | `Wakapod-macOS-X.Y.Z.dmg` | [Mac app](https://doc.wakapod.app/mac/) |
 | **Wakapod for Playdate** | Playdate | `Wakapod-Playdate-X.Y.Z.pdx.zip` | [Playdate client](https://doc.wakapod.app/playdate/) |
 | **Wakapod for NextUI** | TrimUI Brick, TrimUI Smart Pro (NextUI) | `Wakapod-NextUI-tg5040-X.Y.Z.zip` | [NextUI client](https://doc.wakapod.app/nextui/) |
 | **Wakapod for KOReader** | E-readers running KOReader (playback on some Kobo models only) | `Wakapod-KOReader-X.Y.Z.zip` | [KOReader client](https://doc.wakapod.app/koreader/) |
 
 All clients share one version number: every [release](https://github.com/jeremieb/wakapod-clients/releases) holds
 the files of each client built for that version, with its own section of the release notes.
+
+## Wakapod for Mac
+
+The full Wakapod app for your desktop: feed, queue, saved episodes, folders, and offline downloads. Download
+`Wakapod-macOS-X.Y.Z.dmg` from the [latest release](https://github.com/jeremieb/wakapod-clients/releases/latest),
+open it, and drag **Wakapod** into **Applications**. The app is signed and notarized by Apple. Sign in with Apple or
+Google. Premium is bought on the web with the same account, or carries over from your other apps.
+
+A `.sha256` file next to the `.dmg` lets you check the download with `shasum -a 256`.
+
+[Full Mac guide →](https://doc.wakapod.app/mac/)
+
+The rest of this page covers the clients for handhelds and e-readers.
 
 ## What you need
 
@@ -110,7 +123,8 @@ then restart KOReader. Open Wakapod from its icon in the top menu bar, or from *
 
 ## Updating
 
-Download the new release and install it the same way. You stay signed in.
+Download the new release and install it the same way. On Mac, choose **Replace** when the Finder asks. You stay
+signed in.
 
 ## Help
 
