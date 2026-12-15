@@ -79,17 +79,26 @@ Playdate from **Settings > Games**. You can also unzip it and copy `Wakapod.pdx`
 
 ## Wakapod for NextUI
 
+A podcast player for TrimUI handhelds running [NextUI](https://github.com/LoveRetro/NextUI). Browse your feed and
+subscriptions, manage your queue, play any MP3 episode, and keep listening while you play a game.
+
 Download `Wakapod-NextUI-tg5040-X.Y.Z.zip` from the [latest release](https://github.com/jeremieb/wakapod-clients/releases/latest),
 unzip it at the root of the SD card (it adds `Tools/tg5040/Wakapod.pak`), then open **Tools > Wakapod**.
 
 | Button | Action |
 |---|---|
-| **A** | Play or pause |
-| **Left** or **L1** | Back 15 seconds |
-| **Right** or **R1** | Forward 30 seconds |
-| **Y** | Save the episode to your favorites, or remove it |
-| **SELECT** twice | Sign out |
-| **B** or **MENU** | Quit (playback pauses and your position is saved) |
+| **L1** / **R1** | Change tabs: Now Playing, Queue, Feed, Subscriptions |
+| **A** | Play, pause, or open |
+| **B** | Go back |
+| **Left** / **Right** | On Now Playing: back 15 seconds, forward 30 seconds |
+| **L2** / **R2** | On Now Playing: previous or next episode. In Feed and Subscriptions: change the filter |
+| **X** | More actions. In the queue: move the episode |
+| **Y** | Add the episode to the queue, or remove it. On Now Playing: save it to your favorites |
+| **START** / **SELECT** | Go to Now Playing / the queue |
+| **MENU** | Refresh, About, Sign out, Play in background, Quit |
+
+**Listen while you play a game:** press **MENU** and choose **Play in background**. Open Wakapod again to pause, skip, or
+choose another episode.
 
 `Wakapod.pak.zip` in each release is the same pak, for the NextUI Pak Store. The `pak.json` at the root of this
 repository describes it for the store.
