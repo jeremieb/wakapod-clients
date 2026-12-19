@@ -1,6 +1,6 @@
 {
   "name": "Wakapod",
-  "version": "v0.1.6",
+  "version": "v0.1.8",
   "type": "TOOL",
   "description": "Your Wakapod podcasts: feed, subscriptions, folders, queue and player, in sync with the other Wakapod apps. Sign in at wakapod.app/link.",
   "author": "Wakapod",
@@ -10,6 +10,8 @@
     "tg5040"
   ],
   "changelog": {
+    "v0.1.8": "Wakapod now updates itself: when a new version is out, MENU shows Update; it downloads while you listen, is checked, then Restart now. A new version that does not start goes back to the one before.",
+    "v0.1.7": "No change to the app: the version number follows the other Wakapod clients.",
     "v0.1.6": "New look with Now Playing, Queue, Feed and Subscriptions. Play any episode, manage the queue and folders, search and subscribe. Play in background (MENU) while you play a game. L1 / R1 change tabs, left / right skip, B goes back; Sign out and Quit are in MENU.",
     "v0.1.5": "Pausing, playing on and finishing an episode no longer move the position back after another Wakapod app has started playing.",
     "v0.1.4": "Fixed playback that could stay on Buffering. Each device now gets its own key; updating keeps you signed in.",
