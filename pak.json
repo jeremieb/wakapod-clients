@@ -9,6 +9,12 @@
   "platforms": [
     "tg5040"
   ],
+  "screenshots": [
+    "nextui/screenshots/now-playing.png",
+    "nextui/screenshots/feed.png",
+    "nextui/screenshots/podcast.png",
+    "nextui/screenshots/queue-move.png"
+  ],
   "changelog": {
     "v0.1.8": "Wakapod now updates itself: when a new version is out, MENU shows Update; it downloads while you listen, is checked, then Restart now. A new version that does not start goes back to the one before.",
     "v0.1.7": "No change to the app: the version number follows the other Wakapod clients.",
