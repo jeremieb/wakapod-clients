@@ -1,6 +1,6 @@
 {
   "name": "Wakapod",
-  "version": "v0.1.10",
+  "version": "v0.1.11",
   "type": "TOOL",
   "description": "Your Wakapod podcasts: feed, subscriptions, folders, queue and player, in sync with the other Wakapod apps. Sign in at wakapod.app/link.",
   "author": "Wakapod",
@@ -16,6 +16,7 @@
     "nextui/screenshots/queue-move.png"
   ],
   "changelog": {
+    "v0.1.11": "No change to the app: the version number follows the other Wakapod clients.",
     "v0.1.10": "Session counts now carry the client's name in a field TelemetryDeck keeps. In 0.1.9 the name was lost. Nothing else is sent. 0.1.8 cannot update itself to this version: install it by hand or from the Pak Store.",
     "v0.1.9": "Wakapod now counts sessions: when you start using it, it sends its name, its version and a random install id to TelemetryDeck. Nothing about your account, your device or what you listen to. Install this version by hand or from the Pak Store: 0.1.8 cannot update itself to it, because the key that signs updates has changed. The next ones come by themselves.",
     "v0.1.8": "Wakapod now updates itself: when a new version is out, MENU shows Update; it downloads while you listen, is checked, then Restart now. A new version that does not start goes back to the one before.",
